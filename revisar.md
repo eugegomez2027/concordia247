@@ -3258,3 +3258,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-11-29 04:59 UTC
 - Continúa por tierra y agua la búsqueda de Marcos Almada — https://diarioelsol.com.ar/contenido/63996/continua-por-tierra-y-agua-la-busqueda-de-marcos-almada _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-11-29 23:36 UTC
+- Megaoperativos en Concordia: retuvieron 60 motocicletas y detuvieron a un hombre tras una persecución — https://concordia24.com.ar/megaoperativos-en-concordia-retuvieron-60-motocicletas-y-detuvieron-a-un-hombre-tras-una-persecucion/ _(bloqueado: contiene keyword 'policía')_
