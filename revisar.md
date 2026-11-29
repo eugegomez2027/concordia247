@@ -3254,3 +3254,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-11-28 00:56 UTC
 - La Policía de Concordia incorporó 32 operadores de dispositivos de letalidad reducida Byrna — https://concordia24.com.ar/la-policia-de-concordia-incorporo-32-operadores-de-dispositivos-de-letalidad-reducida-byrna/ _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-11-29 04:59 UTC
+- Continúa por tierra y agua la búsqueda de Marcos Almada — https://diarioelsol.com.ar/contenido/63996/continua-por-tierra-y-agua-la-busqueda-de-marcos-almada _(bloqueado: contiene keyword 'policía')_
