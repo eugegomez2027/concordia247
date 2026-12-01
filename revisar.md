@@ -3262,3 +3262,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-11-29 23:36 UTC
 - Megaoperativos en Concordia: retuvieron 60 motocicletas y detuvieron a un hombre tras una persecución — https://concordia24.com.ar/megaoperativos-en-concordia-retuvieron-60-motocicletas-y-detuvieron-a-un-hombre-tras-una-persecucion/ _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-12-01 13:36 UTC
+- Egresó la 88º promoción de la Escuela Superior de Oficiales de la Policía — https://concordia24.com.ar/egreso-la-88o-promocion-de-la-escuela-superior-de-oficiales-de-la-policia/ _(bloqueado: contiene keyword 'policía')_
