@@ -3266,3 +3266,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-01 13:36 UTC
 - Egresó la 88º promoción de la Escuela Superior de Oficiales de la Policía — https://concordia24.com.ar/egreso-la-88o-promocion-de-la-escuela-superior-de-oficiales-de-la-policia/ _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-12-02 14:45 UTC
+- Tres allanamientos por un robo: dos detenidos y secuestro de cocaína — https://concordia24.com.ar/tres-allanamientos-por-un-robo-dos-detenidos-y-secuestro-de-cocaina/ _(bloqueado: contiene keyword 'policía')_
