@@ -3270,3 +3270,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-02 14:45 UTC
 - Tres allanamientos por un robo: dos detenidos y secuestro de cocaína — https://concordia24.com.ar/tres-allanamientos-por-un-robo-dos-detenidos-y-secuestro-de-cocaina/ _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-12-05 00:28 UTC
+- Un niño de 6 años fue trasladado al hospital tras un choque entre dos motos — https://concordia24.com.ar/un-nino-de-6-anos-fue-trasladado-al-hospital-tras-un-choque-entre-dos-motos/ _(bloqueado: contiene keyword 'menor')_
