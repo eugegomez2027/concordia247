@@ -3279,3 +3279,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-06 05:17 UTC
 - Fenómeno de El Niño: Paraná se prepara con carpas móviles y prevé evacuaciones en Bajada Grande a fin de mes — https://diarioelsol.com.ar/contenido/64102/fenomeno-de-el-nino-parana-se-prepara-con-carpas-moviles-y-preve-evacuaciones-en _(bloqueado: contiene keyword 'niño')_
 - Investigan una presunta situación de abuso entre alumnos de una escuela primaria de Concordia — https://diarioelsol.com.ar/contenido/64107/investigan-una-presunta-situacion-de-abuso-entre-alumnos-de-una-escuela-primaria _(bloqueado: contiene keyword 'niño')_
+
+
+## Tanda 2026-12-06 15:00 UTC
+- Condenan a una pareja de Concordia vinculada al narco paranaense Caudana — https://diarioelsol.com.ar/contenido/64112/condenan-a-una-pareja-de-concordia-vinculada-al-narco-paranaense-caudana _(bloqueado: contiene keyword 'allanamiento')_
