@@ -3274,3 +3274,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-05 00:28 UTC
 - Un niño de 6 años fue trasladado al hospital tras un choque entre dos motos — https://concordia24.com.ar/un-nino-de-6-anos-fue-trasladado-al-hospital-tras-un-choque-entre-dos-motos/ _(bloqueado: contiene keyword 'menor')_
+
+
+## Tanda 2026-12-06 05:17 UTC
+- Fenómeno de El Niño: Paraná se prepara con carpas móviles y prevé evacuaciones en Bajada Grande a fin de mes — https://diarioelsol.com.ar/contenido/64102/fenomeno-de-el-nino-parana-se-prepara-con-carpas-moviles-y-preve-evacuaciones-en _(bloqueado: contiene keyword 'niño')_
+- Investigan una presunta situación de abuso entre alumnos de una escuela primaria de Concordia — https://diarioelsol.com.ar/contenido/64107/investigan-una-presunta-situacion-de-abuso-entre-alumnos-de-una-escuela-primaria _(bloqueado: contiene keyword 'niño')_
