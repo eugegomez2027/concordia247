@@ -3283,3 +3283,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-06 15:00 UTC
 - Condenan a una pareja de Concordia vinculada al narco paranaense Caudana — https://diarioelsol.com.ar/contenido/64112/condenan-a-una-pareja-de-concordia-vinculada-al-narco-paranaense-caudana _(bloqueado: contiene keyword 'allanamiento')_
+
+
+## Tanda 2026-12-07 05:41 UTC
+- Doble accidente de tránsito generado por menor en motocicleta — https://diarioelsol.com.ar/contenido/64116/doble-accidente-de-transito-generado-por-menor-en-motocicleta _(bloqueado: contiene keyword 'menor')_
+- Juicio por la desaparición de Loan Peña: declara el abuelo de Lucio Dupuy — https://diarioelsol.com.ar/contenido/64121/juicio-por-la-desaparicion-de-loan-pena-declara-el-abuelo-de-lucio-dupuy _(bloqueado: contiene keyword 'asesin')_
