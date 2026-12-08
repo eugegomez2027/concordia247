@@ -3288,3 +3288,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-07 05:41 UTC
 - Doble accidente de tránsito generado por menor en motocicleta — https://diarioelsol.com.ar/contenido/64116/doble-accidente-de-transito-generado-por-menor-en-motocicleta _(bloqueado: contiene keyword 'menor')_
 - Juicio por la desaparición de Loan Peña: declara el abuelo de Lucio Dupuy — https://diarioelsol.com.ar/contenido/64121/juicio-por-la-desaparicion-de-loan-pena-declara-el-abuelo-de-lucio-dupuy _(bloqueado: contiene keyword 'asesin')_
+
+
+## Tanda 2026-12-08 09:22 UTC
+- Absolvieron a la pediatra acusada de mala praxis por la muerte de un niño en Gualeguaychú — https://diarioelsol.com.ar/contenido/64129/absolvieron-a-la-pediatra-acusada-de-mala-praxis-por-la-muerte-de-un-nino-en-gua _(bloqueado: contiene keyword 'niño')_
+- Otro homicidio sacude a Entre Ríos: Un hombre fue atacado a puñaladas en su casa. — https://diarioelsol.com.ar/contenido/64128/otro-homicidio-sacude-a-entre-rios-un-hombre-fue-atacado-a-punaladas-en-su-casa _(bloqueado: contiene keyword 'homicidio')_
