@@ -3293,3 +3293,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-08 09:22 UTC
 - Absolvieron a la pediatra acusada de mala praxis por la muerte de un niño en Gualeguaychú — https://diarioelsol.com.ar/contenido/64129/absolvieron-a-la-pediatra-acusada-de-mala-praxis-por-la-muerte-de-un-nino-en-gua _(bloqueado: contiene keyword 'niño')_
 - Otro homicidio sacude a Entre Ríos: Un hombre fue atacado a puñaladas en su casa. — https://diarioelsol.com.ar/contenido/64128/otro-homicidio-sacude-a-entre-rios-un-hombre-fue-atacado-a-punaladas-en-su-casa _(bloqueado: contiene keyword 'homicidio')_
+
+
+## Tanda 2026-12-08 22:55 UTC
+- Operativo Saturación: retuvieron 47 motos e identificaron 172 personas — https://concordia24.com.ar/operativo-saturacion-retuvieron-47-motos-e-identificaron-172-personas/ _(bloqueado: contiene keyword 'policial')_
