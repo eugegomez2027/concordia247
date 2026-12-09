@@ -3297,3 +3297,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-08 22:55 UTC
 - Operativo Saturación: retuvieron 47 motos e identificaron 172 personas — https://concordia24.com.ar/operativo-saturacion-retuvieron-47-motos-e-identificaron-172-personas/ _(bloqueado: contiene keyword 'policial')_
+
+
+## Tanda 2026-12-09 08:59 UTC
+- Un joven de 18 años fue aprehendido con 83 envoltorios de cocaína y más de $220.000 — https://concordia24.com.ar/un-joven-de-18-anos-fue-aprehendido-con-83-envoltorios-de-cocaina-y-mas-de-220-000/ _(bloqueado: contiene keyword 'policial')_
