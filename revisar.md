@@ -3301,3 +3301,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-09 08:59 UTC
 - Un joven de 18 años fue aprehendido con 83 envoltorios de cocaína y más de $220.000 — https://concordia24.com.ar/un-joven-de-18-anos-fue-aprehendido-con-83-envoltorios-de-cocaina-y-mas-de-220-000/ _(bloqueado: contiene keyword 'policial')_
+
+
+## Tanda 2026-12-10 02:06 UTC
+- El RUAER abrió una convocatoria pública provincial para la adopción de dos hermanos — https://concordia24.com.ar/el-ruaer-abrio-una-convocatoria-publica-provincial-para-la-adopcion-de-dos-hermanos/ _(bloqueado: contiene keyword 'adolescente')_
+- El doctor Emmanuel Almirón impulsó una cautelar para que Unión Personal entregue medicamentos al 100% en 24 horas — https://concordia24.com.ar/el-doctor-emmanuel-almiron-impulso-una-cautelar-para-que-union-personal-entregue-medicamentos-al-100-en-24-horas/ _(bloqueado: contiene keyword 'niño')_
