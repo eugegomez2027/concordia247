@@ -3306,3 +3306,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-10 02:06 UTC
 - El RUAER abrió una convocatoria pública provincial para la adopción de dos hermanos — https://concordia24.com.ar/el-ruaer-abrio-una-convocatoria-publica-provincial-para-la-adopcion-de-dos-hermanos/ _(bloqueado: contiene keyword 'adolescente')_
 - El doctor Emmanuel Almirón impulsó una cautelar para que Unión Personal entregue medicamentos al 100% en 24 horas — https://concordia24.com.ar/el-doctor-emmanuel-almiron-impulso-una-cautelar-para-que-union-personal-entregue-medicamentos-al-100-en-24-horas/ _(bloqueado: contiene keyword 'niño')_
+
+
+## Tanda 2026-12-10 21:46 UTC
+- Secuestraron 289 gramos de cocaína y otros 26 envoltorios: una mujer fue detenida en Concordia — https://concordia24.com.ar/secuestraron-289-gramos-de-cocaina-y-otros-26-envoltorios-una-mujer-fue-detenida-en-concordia/ _(bloqueado: contiene keyword 'policial')_
