@@ -3310,3 +3310,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-10 21:46 UTC
 - Secuestraron 289 gramos de cocaína y otros 26 envoltorios: una mujer fue detenida en Concordia — https://concordia24.com.ar/secuestraron-289-gramos-de-cocaina-y-otros-26-envoltorios-una-mujer-fue-detenida-en-concordia/ _(bloqueado: contiene keyword 'policial')_
+
+
+## Tanda 2026-12-11 13:10 UTC
+- Un camión perdió el control y chocó contra un auto en la Ruta 12: cuatro heridos y reportan 4 kilómetros de fila — https://diarioelsol.com.ar/contenido/64185/un-camion-perdio-el-control-y-choco-contra-un-auto-en-la-ruta-12-cuatro-heridos- _(bloqueado: contiene keyword 'adolescente')_
+- Detenido en la cárcel de Concordia denunció falta de atención médica por el personal del Servicio Penitenciario. — https://diarioelsol.com.ar/contenido/64184/detenido-en-la-carcel-de-concordia-denuncio-falta-de-atencion-medica-por-el-pers _(bloqueado: contiene keyword 'detenido')_
