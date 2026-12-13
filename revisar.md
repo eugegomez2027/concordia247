@@ -3320,3 +3320,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-13 03:42 UTC
 - Robaron 32 metros de cable y dejaron nuevamente sin agua a vecinos del barrio San Francisco Este — https://concordia24.com.ar/robaron-32-metros-de-cable-y-dejaron-nuevamente-sin-agua-a-vecinos-del-barrio-san-francisco-este/ _(bloqueado: contiene keyword 'robo')_
 - La Departamental de Escuelas de Concordia separó preventivamente a una docente denunciada — https://concordia24.com.ar/la-departamental-de-escuelas-de-concordia-separo-preventivamente-a-una-docente-denunciada/ _(bloqueado: contiene keyword 'denuncia')_
+
+
+## Tanda 2026-12-13 20:44 UTC
+- Emitieron alerta amarilla este sábado y domingo en diez departamentos — https://concordia24.com.ar/emitieron-alerta-amarilla-este-sabado-y-domingo-en-diez-departamentos/ _(bloqueado: contiene keyword 'niño')_
+- Federal: La policía lo detuvo luego de que rompió la vidriera de un comercio con una silla — https://concordia24.com.ar/federal-la-policia-lo-detuvo-luego-de-que-rompio-la-vidriera-de-un-comercio-con-una-silla/ _(bloqueado: contiene keyword 'policía')_
