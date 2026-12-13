@@ -3315,3 +3315,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-11 13:10 UTC
 - Un camión perdió el control y chocó contra un auto en la Ruta 12: cuatro heridos y reportan 4 kilómetros de fila — https://diarioelsol.com.ar/contenido/64185/un-camion-perdio-el-control-y-choco-contra-un-auto-en-la-ruta-12-cuatro-heridos- _(bloqueado: contiene keyword 'adolescente')_
 - Detenido en la cárcel de Concordia denunció falta de atención médica por el personal del Servicio Penitenciario. — https://diarioelsol.com.ar/contenido/64184/detenido-en-la-carcel-de-concordia-denuncio-falta-de-atencion-medica-por-el-pers _(bloqueado: contiene keyword 'detenido')_
+
+
+## Tanda 2026-12-13 03:42 UTC
+- Robaron 32 metros de cable y dejaron nuevamente sin agua a vecinos del barrio San Francisco Este — https://concordia24.com.ar/robaron-32-metros-de-cable-y-dejaron-nuevamente-sin-agua-a-vecinos-del-barrio-san-francisco-este/ _(bloqueado: contiene keyword 'robo')_
+- La Departamental de Escuelas de Concordia separó preventivamente a una docente denunciada — https://concordia24.com.ar/la-departamental-de-escuelas-de-concordia-separo-preventivamente-a-una-docente-denunciada/ _(bloqueado: contiene keyword 'denuncia')_
