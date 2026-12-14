@@ -3325,3 +3325,9 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-13 20:44 UTC
 - Emitieron alerta amarilla este sábado y domingo en diez departamentos — https://concordia24.com.ar/emitieron-alerta-amarilla-este-sabado-y-domingo-en-diez-departamentos/ _(bloqueado: contiene keyword 'niño')_
 - Federal: La policía lo detuvo luego de que rompió la vidriera de un comercio con una silla — https://concordia24.com.ar/federal-la-policia-lo-detuvo-luego-de-que-rompio-la-vidriera-de-un-comercio-con-una-silla/ _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-12-14 11:56 UTC
+- El temporal sorprendió a la Expo Navidad y feriantes denunciaron pérdidas y falta de asistencia — https://concordia24.com.ar/el-temporal-sorprendio-a-la-expo-navidad-y-feriantes-denunciaron-perdidas-y-falta-de-asistencia/ _(bloqueado: contiene keyword 'denuncia')_
+- Hallaron en Campana a la joven buscada desde Paysandú: detuvieron a un hombre que la habría trasladado por Colón — https://diarioelsol.com.ar/contenido/64217/hallaron-en-campana-a-la-joven-buscada-desde-paysandu-detuvieron-a-un-hombre-que _(bloqueado: contiene keyword 'detenido')_
+- Continúa la búsqueda intensa de una docente en zona rural — https://diarioelsol.com.ar/contenido/64214/continua-la-busqueda-intensa-de-una-docente-en-zona-rural _(bloqueado: contiene keyword 'policía')_
