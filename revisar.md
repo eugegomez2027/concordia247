@@ -3331,3 +3331,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 - El temporal sorprendió a la Expo Navidad y feriantes denunciaron pérdidas y falta de asistencia — https://concordia24.com.ar/el-temporal-sorprendio-a-la-expo-navidad-y-feriantes-denunciaron-perdidas-y-falta-de-asistencia/ _(bloqueado: contiene keyword 'denuncia')_
 - Hallaron en Campana a la joven buscada desde Paysandú: detuvieron a un hombre que la habría trasladado por Colón — https://diarioelsol.com.ar/contenido/64217/hallaron-en-campana-a-la-joven-buscada-desde-paysandu-detuvieron-a-un-hombre-que _(bloqueado: contiene keyword 'detenido')_
 - Continúa la búsqueda intensa de una docente en zona rural — https://diarioelsol.com.ar/contenido/64214/continua-la-busqueda-intensa-de-una-docente-en-zona-rural _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-12-16 16:35 UTC
+- Persecución policial, secuestro de cocaína y joven de 18 años detenido — https://concordia24.com.ar/persecucion-policial-secuestro-de-cocaina-y-joven-de-18-anos-detenido/ _(bloqueado: contiene keyword 'policial')_
