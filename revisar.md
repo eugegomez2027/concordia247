@@ -3335,3 +3335,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-16 16:35 UTC
 - Persecución policial, secuestro de cocaína y joven de 18 años detenido — https://concordia24.com.ar/persecucion-policial-secuestro-de-cocaina-y-joven-de-18-anos-detenido/ _(bloqueado: contiene keyword 'policial')_
+
+
+## Tanda 2026-12-17 12:12 UTC
+- Docente desaparecida en Corrientes: encontraron ropa y un cuchillo con sangre en la casa de uno de los sospechosos — https://diarioelsol.com.ar/contenido/64245/docente-desaparecida-en-corrientes-encontraron-ropa-y-un-cuchillo-con-sangre-en _(bloqueado: contiene keyword 'detenido')_
