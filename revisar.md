@@ -3344,3 +3344,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-18 03:34 UTC
 - Seis allanamientos en Concordia y Federal: secuestraron cocaína, más de 2,5 millones de pesos y detuvieron a dos hombres — https://concordia24.com.ar/seis-allanamientos-en-concordia-y-federal-secuestraron-cocaina-mas-de-25-millones-y-detuvieron-a-dos-hombres/ _(bloqueado: contiene keyword 'allanamiento')_
 - San Salvador: intervinieron Bomberos por varios focos de quema en un establecimiento rural — https://concordia24.com.ar/san-salvador-intervinieron-bomberos-por-varios-focos-de-quema-en-un-establecimiento-rural/ _(bloqueado: contiene keyword 'policial')_
+
+
+## Tanda 2026-12-18 11:51 UTC
+- Alerta en el sector forestal: Pymes luchan por no cerrar ante la caída de ventas y el impacto del clima — https://diarioelsol.com.ar/contenido/64270/alerta-en-el-sector-forestal-pymes-luchan-por-no-cerrar-ante-la-caida-de-ventas- _(bloqueado: contiene keyword 'niño')_
+- Adolescente está grave tras ser picado por una víbora en el campo — https://diarioelsol.com.ar/contenido/64277/adolescente-esta-grave-tras-ser-picado-por-una-vibora-en-el-campo _(bloqueado: contiene keyword 'adolescente')_
