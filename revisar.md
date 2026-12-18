@@ -3349,3 +3349,10 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-18 11:51 UTC
 - Alerta en el sector forestal: Pymes luchan por no cerrar ante la caída de ventas y el impacto del clima — https://diarioelsol.com.ar/contenido/64270/alerta-en-el-sector-forestal-pymes-luchan-por-no-cerrar-ante-la-caida-de-ventas- _(bloqueado: contiene keyword 'niño')_
 - Adolescente está grave tras ser picado por una víbora en el campo — https://diarioelsol.com.ar/contenido/64277/adolescente-esta-grave-tras-ser-picado-por-una-vibora-en-el-campo _(bloqueado: contiene keyword 'adolescente')_
+
+
+## Tanda 2026-12-18 17:14 UTC
+- El doctor Emmanuel Almirón intervino en un fallo que obliga a OSER a cubrir un tratamiento integral para un adolescente — https://concordia24.com.ar/el-doctor-emmanuel-almiron-intervino-en-un-fallo-que-obliga-a-oser-a-cubrir-un-tratamiento-integral-para-un-adolescente/ _(bloqueado: contiene keyword 'adolescente')_
+- Jornada de capacitación sobre intervención policial en situaciones de crisis y prevención en salud mental — https://concordia24.com.ar/jornada-de-capacitacion-sobre-intervencion-policial-en-situaciones-de-crisis-y-prevencion-en-salud-mental/ _(bloqueado: contiene keyword 'policial')_
+- Últimos días para postularse para la adopción de dos hermanos adolescentes — https://concordia24.com.ar/ultimos-dias-para-postularse-para-la-adopcion-de-dos-hermanos-adolescentes/ _(bloqueado: contiene keyword 'adolescente')_
+- Un menor resultó lesionado tras choque entre un auto y una moto — https://concordia24.com.ar/un-menor-resulto-lesionado-tras-choque-entre-un-auto-y-una-moto/ _(bloqueado: contiene keyword 'menor')_
