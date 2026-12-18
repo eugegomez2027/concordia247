@@ -3356,3 +3356,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 - Jornada de capacitación sobre intervención policial en situaciones de crisis y prevención en salud mental — https://concordia24.com.ar/jornada-de-capacitacion-sobre-intervencion-policial-en-situaciones-de-crisis-y-prevencion-en-salud-mental/ _(bloqueado: contiene keyword 'policial')_
 - Últimos días para postularse para la adopción de dos hermanos adolescentes — https://concordia24.com.ar/ultimos-dias-para-postularse-para-la-adopcion-de-dos-hermanos-adolescentes/ _(bloqueado: contiene keyword 'adolescente')_
 - Un menor resultó lesionado tras choque entre un auto y una moto — https://concordia24.com.ar/un-menor-resulto-lesionado-tras-choque-entre-un-auto-y-una-moto/ _(bloqueado: contiene keyword 'menor')_
+
+
+## Tanda 2026-12-18 21:29 UTC
+- Joven de 18 años detenido por circular con envoltorios de drogas. — https://diarioelsol.com.ar/contenido/64281/joven-de-18-anos-detenido-por-circular-con-envoltorios-de-drogas _(bloqueado: contiene keyword 'detenido')_
