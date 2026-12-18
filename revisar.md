@@ -3339,3 +3339,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-17 12:12 UTC
 - Docente desaparecida en Corrientes: encontraron ropa y un cuchillo con sangre en la casa de uno de los sospechosos — https://diarioelsol.com.ar/contenido/64245/docente-desaparecida-en-corrientes-encontraron-ropa-y-un-cuchillo-con-sangre-en _(bloqueado: contiene keyword 'detenido')_
+
+
+## Tanda 2026-12-18 03:34 UTC
+- Seis allanamientos en Concordia y Federal: secuestraron cocaína, más de 2,5 millones de pesos y detuvieron a dos hombres — https://concordia24.com.ar/seis-allanamientos-en-concordia-y-federal-secuestraron-cocaina-mas-de-25-millones-y-detuvieron-a-dos-hombres/ _(bloqueado: contiene keyword 'allanamiento')_
+- San Salvador: intervinieron Bomberos por varios focos de quema en un establecimiento rural — https://concordia24.com.ar/san-salvador-intervinieron-bomberos-por-varios-focos-de-quema-en-un-establecimiento-rural/ _(bloqueado: contiene keyword 'policial')_
