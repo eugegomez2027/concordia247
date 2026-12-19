@@ -3365,3 +3365,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-19 03:29 UTC
 - Menor con antecedentes robó y faenó una vaca: fue interceptado por la Policía cuando huía del campo — https://diarioelsol.com.ar/contenido/64285/menor-con-antecedentes-robo-y-faeno-una-vaca-fue-interceptado-por-la-policia-cua _(bloqueado: contiene keyword 'policía')_
 - Dictaron 70 días de prisión preventiva para el acusado de matar a un hombre frente a su hijo de 11 años — https://diarioelsol.com.ar/contenido/64289/dictaron-70-dias-de-prision-preventiva-para-el-acusado-de-matar-a-un-hombre-fren _(bloqueado: contiene keyword 'asesin')_
+
+
+## Tanda 2026-12-19 16:23 UTC
+- Lamentable: un motociclista falleció al caer del rodado a la cinta asfáltica — https://concordia24.com.ar/lamentable-un-motociclista-fallecio-al-caer-del-rodado-a-la-cinta-asfaltica/ _(bloqueado: contiene keyword 'policial')_
