@@ -3369,3 +3369,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-19 16:23 UTC
 - Lamentable: un motociclista falleció al caer del rodado a la cinta asfáltica — https://concordia24.com.ar/lamentable-un-motociclista-fallecio-al-caer-del-rodado-a-la-cinta-asfaltica/ _(bloqueado: contiene keyword 'policial')_
+
+
+## Tanda 2026-12-19 20:46 UTC
+- Colectivo de Federación impactó en Paraná con un móvil Policial, fue secuestrado. — https://diarioelsol.com.ar/contenido/64303/colectivo-de-federacion-impacto-en-parana-con-un-movil-policial-fue-secuestrado _(bloqueado: contiene keyword 'policial')_
+- Caso Nancy Godoy: qué encontraron en la vivienda de una de las detenidas — https://diarioelsol.com.ar/contenido/64307/caso-nancy-godoy-que-encontraron-en-la-vivienda-de-una-de-las-detenidas _(bloqueado: contiene keyword 'allanamiento')_
