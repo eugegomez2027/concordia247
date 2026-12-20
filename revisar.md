@@ -3374,3 +3374,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-19 20:46 UTC
 - Colectivo de Federación impactó en Paraná con un móvil Policial, fue secuestrado. — https://diarioelsol.com.ar/contenido/64303/colectivo-de-federacion-impacto-en-parana-con-un-movil-policial-fue-secuestrado _(bloqueado: contiene keyword 'policial')_
 - Caso Nancy Godoy: qué encontraron en la vivienda de una de las detenidas — https://diarioelsol.com.ar/contenido/64307/caso-nancy-godoy-que-encontraron-en-la-vivienda-de-una-de-las-detenidas _(bloqueado: contiene keyword 'allanamiento')_
+
+
+## Tanda 2026-12-20 03:11 UTC
+- Ameba “come-cerebros”: cómo ingresa por la nariz y por qué puede ser fatal — https://diarioelsol.com.ar/contenido/64312/ameba-come-cerebros-como-ingresa-por-la-nariz-y-por-que-puede-ser-fatal _(bloqueado: contiene keyword 'niño')_
