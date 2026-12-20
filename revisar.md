@@ -3378,3 +3378,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-20 03:11 UTC
 - Ameba “come-cerebros”: cómo ingresa por la nariz y por qué puede ser fatal — https://diarioelsol.com.ar/contenido/64312/ameba-come-cerebros-como-ingresa-por-la-nariz-y-por-que-puede-ser-fatal _(bloqueado: contiene keyword 'niño')_
+
+
+## Tanda 2026-12-20 11:28 UTC
+- Juicio por Loan: un vidente y un cura, entre los siete testigos convocados para este jueves — https://diarioelsol.com.ar/contenido/64315/juicio-por-loan-un-vidente-y-un-cura-entre-los-siete-testigos-convocados-para-es _(bloqueado: contiene keyword 'niño')_
+- El Gobierno francés evalúa suspender las redes sociales durante las próximas protestas masivas para impedir que se organicen saqueos — https://diarioelsol.com.ar/contenido/64314/el-gobierno-frances-evalua-suspender-las-redes-sociales-durante-las-proximas-pro _(bloqueado: contiene keyword 'robo')_
