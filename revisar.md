@@ -3389,3 +3389,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 - Fue sorprendido cuando cortaba cables de un poste de luz y terminó detenido — https://concordia24.com.ar/fue-sorprendido-cuando-cortaba-cables-de-un-poste-de-luz-y-termino-detenido/ _(bloqueado: contiene keyword 'robo')_
 - Un motociclista detenido a la madrugada por circular con cebollines de cocaína. — https://diarioelsol.com.ar/contenido/64318/un-motociclista-detenido-a-la-madrugada-por-circular-con-cebollines-de-cocaina _(bloqueado: contiene keyword 'detenido')_
 - Un juez los condenó, pero anularon el juicio y un jurado los declaró no culpables — https://diarioelsol.com.ar/contenido/64326/un-juez-los-condeno-pero-anularon-el-juicio-y-un-jurado-los-declaro-no-culpables _(bloqueado: contiene keyword 'crimen')_
+
+
+## Tanda 2026-12-20 20:58 UTC
+- Motín en una comisaría porteña: liberaron al policía que los presos tomaron de rehén — https://diarioelsol.com.ar/contenido/64323/motin-en-una-comisaria-portena-liberaron-al-policia-que-los-presos-tomaron-de-re _(bloqueado: contiene keyword 'policía')_
+- Una nena de 10 años fue al hospital por dolor de panza: descubrieron que está embarazada y detuvieron a su padrastro — https://diarioelsol.com.ar/contenido/64333/una-nena-de-10-anos-fue-al-hospital-por-dolor-de-panza-descubrieron-que-esta-emb _(bloqueado: contiene keyword 'menor')_
