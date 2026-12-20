@@ -3383,3 +3383,9 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-20 11:28 UTC
 - Juicio por Loan: un vidente y un cura, entre los siete testigos convocados para este jueves — https://diarioelsol.com.ar/contenido/64315/juicio-por-loan-un-vidente-y-un-cura-entre-los-siete-testigos-convocados-para-es _(bloqueado: contiene keyword 'niño')_
 - El Gobierno francés evalúa suspender las redes sociales durante las próximas protestas masivas para impedir que se organicen saqueos — https://diarioelsol.com.ar/contenido/64314/el-gobierno-frances-evalua-suspender-las-redes-sociales-durante-las-proximas-pro _(bloqueado: contiene keyword 'robo')_
+
+
+## Tanda 2026-12-20 16:38 UTC
+- Fue sorprendido cuando cortaba cables de un poste de luz y terminó detenido — https://concordia24.com.ar/fue-sorprendido-cuando-cortaba-cables-de-un-poste-de-luz-y-termino-detenido/ _(bloqueado: contiene keyword 'robo')_
+- Un motociclista detenido a la madrugada por circular con cebollines de cocaína. — https://diarioelsol.com.ar/contenido/64318/un-motociclista-detenido-a-la-madrugada-por-circular-con-cebollines-de-cocaina _(bloqueado: contiene keyword 'detenido')_
+- Un juez los condenó, pero anularon el juicio y un jurado los declaró no culpables — https://diarioelsol.com.ar/contenido/64326/un-juez-los-condeno-pero-anularon-el-juicio-y-un-jurado-los-declaro-no-culpables _(bloqueado: contiene keyword 'crimen')_
