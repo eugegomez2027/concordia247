@@ -3394,3 +3394,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-20 20:58 UTC
 - Motín en una comisaría porteña: liberaron al policía que los presos tomaron de rehén — https://diarioelsol.com.ar/contenido/64323/motin-en-una-comisaria-portena-liberaron-al-policia-que-los-presos-tomaron-de-re _(bloqueado: contiene keyword 'policía')_
 - Una nena de 10 años fue al hospital por dolor de panza: descubrieron que está embarazada y detuvieron a su padrastro — https://diarioelsol.com.ar/contenido/64333/una-nena-de-10-anos-fue-al-hospital-por-dolor-de-panza-descubrieron-que-esta-emb _(bloqueado: contiene keyword 'menor')_
+
+
+## Tanda 2026-12-21 03:33 UTC
+- Controles en ruta permitieron retener envases vacíos de fitosanitarios en el Túnel Subfluvial y Cerrito — https://concordia24.com.ar/controles-en-ruta-permitieron-retener-envases-vacios-de-fitosanitarios-en-el-tunel-subfluvial-y-cerrito/ _(bloqueado: contiene keyword 'policía')_
