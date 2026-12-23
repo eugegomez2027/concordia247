@@ -3398,3 +3398,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-21 03:33 UTC
 - Controles en ruta permitieron retener envases vacíos de fitosanitarios en el Túnel Subfluvial y Cerrito — https://concordia24.com.ar/controles-en-ruta-permitieron-retener-envases-vacios-de-fitosanitarios-en-el-tunel-subfluvial-y-cerrito/ _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-12-23 12:57 UTC
+- Vuelco de un automóvil en la Autovía Artigas: viajaban cinco personas, entre ellas un menor — https://concordia24.com.ar/vuelco-de-un-automovil-en-la-autovia-artigas-viajaban-cinco-personas-entre-ellas-un-menor/ _(bloqueado: contiene keyword 'menor')_
