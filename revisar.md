@@ -3409,3 +3409,10 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 - Cayó en Concordia acusado de robarle 400 mil dólares a una jubilada en Santa Fe. — https://diarioelsol.com.ar/contenido/64365/cayo-en-concordia-acusado-de-robarle-400-mil-dolares-a-una-jubilada-en-santa-fe _(bloqueado: contiene keyword 'detenido')_
 - Grave Preocupación por la presunta circulación de imágenes íntimas hechas con IA en escuela de Estancia Grande. — https://diarioelsol.com.ar/contenido/64364/grave-preocupacion-por-la-presunta-circulacion-de-imagenes-intimas-hechas-con-ia _(bloqueado: contiene keyword 'policía')_
 - Siguen operativos policiales de saturación — https://diarioelsol.com.ar/contenido/64368/siguen-operativos-policiales-de-saturacion _(bloqueado: contiene keyword 'policial')_
+
+
+## Tanda 2026-12-24 22:24 UTC
+- San Salvador: detuvieron a un delincuente con frondoso prontuario que llevaba varios metros de cables y una sierra — https://concordia24.com.ar/san-salvador-detuvieron-a-un-delincuente-con-frondoso-prontuario-que-llevaba-varios-metros-de-cables-y-una-sierra/ _(bloqueado: contiene keyword 'detenido')_
+- Entre Ríos puso en marcha una plataforma digital para monitorear el fenómeno de El Niño y centralizar información — https://concordia24.com.ar/entre-rios-puso-en-marcha-una-plataforma-digital-para-monitorear-el-fenomeno-de-el-nino-y-centralizar-informacion/ _(bloqueado: contiene keyword 'niño')_
+- La Municipalidad decomisó mercadería y clausuró locales por la venta y uso de pirotecnia — https://concordia24.com.ar/la-municipalidad-decomiso-mercaderia-y-clausuro-locales-por-la-venta-y-uso-de-pirotecnia/ _(bloqueado: contiene keyword 'denuncia')_
+- Concepción del Uruguay cerrará su homenajeará a Urquiza un desfile histórico — https://diarioelsol.com.ar/contenido/64374/concepcion-del-uruguay-cerrara-su-homenajeara-a-urquiza-un-desfile-historico _(bloqueado: contiene keyword 'policial')_
