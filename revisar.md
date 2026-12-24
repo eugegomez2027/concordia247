@@ -3402,3 +3402,10 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-23 12:57 UTC
 - Vuelco de un automóvil en la Autovía Artigas: viajaban cinco personas, entre ellas un menor — https://concordia24.com.ar/vuelco-de-un-automovil-en-la-autovia-artigas-viajaban-cinco-personas-entre-ellas-un-menor/ _(bloqueado: contiene keyword 'menor')_
+
+
+## Tanda 2026-12-24 04:31 UTC
+- Dos hombres detenidos tras un violento episodio con disparos: secuestraron un revolver calibre 22 — https://concordia24.com.ar/dos-hombres-detenidos-tras-un-violento-episodio-con-disparos-secuestraron-un-revolver-calibre-22/ _(bloqueado: contiene keyword 'detenido')_
+- Cayó en Concordia acusado de robarle 400 mil dólares a una jubilada en Santa Fe. — https://diarioelsol.com.ar/contenido/64365/cayo-en-concordia-acusado-de-robarle-400-mil-dolares-a-una-jubilada-en-santa-fe _(bloqueado: contiene keyword 'detenido')_
+- Grave Preocupación por la presunta circulación de imágenes íntimas hechas con IA en escuela de Estancia Grande. — https://diarioelsol.com.ar/contenido/64364/grave-preocupacion-por-la-presunta-circulacion-de-imagenes-intimas-hechas-con-ia _(bloqueado: contiene keyword 'policía')_
+- Siguen operativos policiales de saturación — https://diarioelsol.com.ar/contenido/64368/siguen-operativos-policiales-de-saturacion _(bloqueado: contiene keyword 'policial')_
