@@ -3416,3 +3416,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 - Entre Ríos puso en marcha una plataforma digital para monitorear el fenómeno de El Niño y centralizar información — https://concordia24.com.ar/entre-rios-puso-en-marcha-una-plataforma-digital-para-monitorear-el-fenomeno-de-el-nino-y-centralizar-informacion/ _(bloqueado: contiene keyword 'niño')_
 - La Municipalidad decomisó mercadería y clausuró locales por la venta y uso de pirotecnia — https://concordia24.com.ar/la-municipalidad-decomiso-mercaderia-y-clausuro-locales-por-la-venta-y-uso-de-pirotecnia/ _(bloqueado: contiene keyword 'denuncia')_
 - Concepción del Uruguay cerrará su homenajeará a Urquiza un desfile histórico — https://diarioelsol.com.ar/contenido/64374/concepcion-del-uruguay-cerrara-su-homenajeara-a-urquiza-un-desfile-historico _(bloqueado: contiene keyword 'policial')_
+
+
+## Tanda 2026-12-25 04:10 UTC
+- Desnudos falsos con IA en la Agrotécnica: allanaron las casas de tres alumnos y secuestraron 11 celulares — https://diarioelsol.com.ar/contenido/64388/desnudos-falsos-con-ia-en-la-agrotecnica-allanaron-las-casas-de-tres-alumnos-y-s _(bloqueado: contiene keyword 'menor')_
