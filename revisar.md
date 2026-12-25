@@ -3424,3 +3424,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-25 12:55 UTC
 - Francia, al borde del caos: casi mil detenidos tras una nueva jornada de protestas — https://diarioelsol.com.ar/contenido/64394/francia-al-borde-del-caos-casi-mil-detenidos-tras-una-nueva-jornada-de-protestas _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-12-25 22:22 UTC
+- Nuevos "operativos de Saturación" de la Policía en distintos barrios — https://diarioelsol.com.ar/contenido/64397/nuevos-operativos-de-saturacion-de-la-policia-en-distintos-barrios _(bloqueado: contiene keyword 'policía')_
