@@ -3420,3 +3420,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-25 04:10 UTC
 - Desnudos falsos con IA en la Agrotécnica: allanaron las casas de tres alumnos y secuestraron 11 celulares — https://diarioelsol.com.ar/contenido/64388/desnudos-falsos-con-ia-en-la-agrotecnica-allanaron-las-casas-de-tres-alumnos-y-s _(bloqueado: contiene keyword 'menor')_
+
+
+## Tanda 2026-12-25 12:55 UTC
+- Francia, al borde del caos: casi mil detenidos tras una nueva jornada de protestas — https://diarioelsol.com.ar/contenido/64394/francia-al-borde-del-caos-casi-mil-detenidos-tras-una-nueva-jornada-de-protestas _(bloqueado: contiene keyword 'policía')_
