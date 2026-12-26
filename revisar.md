@@ -3428,3 +3428,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-25 22:22 UTC
 - Nuevos "operativos de Saturación" de la Policía en distintos barrios — https://diarioelsol.com.ar/contenido/64397/nuevos-operativos-de-saturacion-de-la-policia-en-distintos-barrios _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-12-26 21:16 UTC
+- En Chajarí se ejecutan reparaciones y mejoras en la UENI El Principito — https://concordia24.com.ar/en-chajari-se-ejecutan-reparaciones-y-mejoras-en-la-ueni-el-principito/ _(bloqueado: contiene keyword 'niño')_
