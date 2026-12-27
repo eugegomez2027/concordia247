@@ -3432,3 +3432,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-26 21:16 UTC
 - En Chajarí se ejecutan reparaciones y mejoras en la UENI El Principito — https://concordia24.com.ar/en-chajari-se-ejecutan-reparaciones-y-mejoras-en-la-ueni-el-principito/ _(bloqueado: contiene keyword 'niño')_
+
+
+## Tanda 2026-12-27 03:50 UTC
+- Vecinos del barrio Juan XXIII denuncian el deterioro de un puente y reclaman una urgente intervención municipal — https://concordia24.com.ar/vecinos-del-barrio-juan-xxiii-denuncian-el-deterioro-de-un-puente-y-reclaman-una-urgente-intervencion-municipal/ _(bloqueado: contiene keyword 'denuncia')_
+- Murió un hombre de 70 años que había sido golpeado durante un asalto en Concordia: hay dos detenidos — https://diarioelsol.com.ar/contenido/64423/murio-un-hombre-de-70-anos-que-habia-sido-golpeado-durante-un-asalto-en-concordi _(bloqueado: contiene keyword 'robo')_
