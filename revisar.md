@@ -3437,3 +3437,9 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-27 03:50 UTC
 - Vecinos del barrio Juan XXIII denuncian el deterioro de un puente y reclaman una urgente intervención municipal — https://concordia24.com.ar/vecinos-del-barrio-juan-xxiii-denuncian-el-deterioro-de-un-puente-y-reclaman-una-urgente-intervencion-municipal/ _(bloqueado: contiene keyword 'denuncia')_
 - Murió un hombre de 70 años que había sido golpeado durante un asalto en Concordia: hay dos detenidos — https://diarioelsol.com.ar/contenido/64423/murio-un-hombre-de-70-anos-que-habia-sido-golpeado-durante-un-asalto-en-concordi _(bloqueado: contiene keyword 'robo')_
+
+
+## Tanda 2026-12-27 12:29 UTC
+- Allanamientos por narcomenudeo en barrio Gerardo Yoya: secuestraron cocaína y detuvieron a dos personas — https://concordia24.com.ar/allanamientos-por-narcomenudeo-en-barrio-gerardo-yoya-secuestraron-cocaina-y-detuvieron-a-dos-personas/ _(bloqueado: contiene keyword 'policía')_
+- Seguirá preso el joven que en febrero irá a juicio por venta de droga junto a una plaza — https://diarioelsol.com.ar/contenido/64426/seguira-preso-el-joven-que-en-febrero-ira-a-juicio-por-venta-de-droga-junto-a-un _(bloqueado: contiene keyword 'homicidio')_
+- Caso Nancy Godoy: encontraron ropa quemada en la casa del capataz y se complica la situación de los acusados — https://diarioelsol.com.ar/contenido/64427/caso-nancy-godoy-encontraron-ropa-quemada-en-la-casa-del-capataz-y-se-complica-l _(bloqueado: contiene keyword 'policía')_
