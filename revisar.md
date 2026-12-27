@@ -3443,3 +3443,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 - Allanamientos por narcomenudeo en barrio Gerardo Yoya: secuestraron cocaína y detuvieron a dos personas — https://concordia24.com.ar/allanamientos-por-narcomenudeo-en-barrio-gerardo-yoya-secuestraron-cocaina-y-detuvieron-a-dos-personas/ _(bloqueado: contiene keyword 'policía')_
 - Seguirá preso el joven que en febrero irá a juicio por venta de droga junto a una plaza — https://diarioelsol.com.ar/contenido/64426/seguira-preso-el-joven-que-en-febrero-ira-a-juicio-por-venta-de-droga-junto-a-un _(bloqueado: contiene keyword 'homicidio')_
 - Caso Nancy Godoy: encontraron ropa quemada en la casa del capataz y se complica la situación de los acusados — https://diarioelsol.com.ar/contenido/64427/caso-nancy-godoy-encontraron-ropa-quemada-en-la-casa-del-capataz-y-se-complica-l _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-12-27 21:46 UTC
+- Quién es Iván Tavella, el hombre acusado de asesinar a dos mujeres en Córdoba y Retiro — https://diarioelsol.com.ar/contenido/64431/quien-es-ivan-tavella-el-hombre-acusado-de-asesinar-a-dos-mujeres-en-cordoba-y-r _(bloqueado: contiene keyword 'asesin')_
