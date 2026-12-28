@@ -3452,3 +3452,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-28 04:15 UTC
 - De no creer: un bebé de apenas 12 días murió luego de que una palta cayera sobre su cabeza — https://diarioelsol.com.ar/contenido/64438/de-no-creer-un-bebe-de-apenas-12-dias-murio-luego-de-que-una-palta-cayera-sobre- _(bloqueado: contiene keyword 'homicidio')_
 - Videos íntimos, humillación con IA y acoso: Argentina lleva el debate sobre la violencia digital a EEUU — https://diarioelsol.com.ar/contenido/64445/videos-intimos-humillacion-con-ia-y-acoso-argentina-lleva-el-debate-sobre-la-vio _(bloqueado: contiene keyword 'adolescente')_
+
+
+## Tanda 2026-12-28 15:19 UTC
+- Fenómeno El Niño: Continúa la situación meteorológica verde para Entre Ríos — https://concordia24.com.ar/fenomeno-el-nino-continua-la-situacion-meteorologica-verde-para-entre-rios/ _(bloqueado: contiene keyword 'niño')_
+- Persecución y disparos al borde de la tragedia: dos policías fueron desafectados tras herir a dos jóvenes — https://diarioelsol.com.ar/contenido/64448/persecucion-y-disparos-al-borde-de-la-tragedia-dos-policias-fueron-desafectados- _(bloqueado: contiene keyword 'policía')_
