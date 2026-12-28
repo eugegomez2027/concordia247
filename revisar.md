@@ -3447,3 +3447,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-27 21:46 UTC
 - Quién es Iván Tavella, el hombre acusado de asesinar a dos mujeres en Córdoba y Retiro — https://diarioelsol.com.ar/contenido/64431/quien-es-ivan-tavella-el-hombre-acusado-de-asesinar-a-dos-mujeres-en-cordoba-y-r _(bloqueado: contiene keyword 'asesin')_
+
+
+## Tanda 2026-12-28 04:15 UTC
+- De no creer: un bebé de apenas 12 días murió luego de que una palta cayera sobre su cabeza — https://diarioelsol.com.ar/contenido/64438/de-no-creer-un-bebe-de-apenas-12-dias-murio-luego-de-que-una-palta-cayera-sobre- _(bloqueado: contiene keyword 'homicidio')_
+- Videos íntimos, humillación con IA y acoso: Argentina lleva el debate sobre la violencia digital a EEUU — https://diarioelsol.com.ar/contenido/64445/videos-intimos-humillacion-con-ia-y-acoso-argentina-lleva-el-debate-sobre-la-vio _(bloqueado: contiene keyword 'adolescente')_
