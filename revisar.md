@@ -3457,3 +3457,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-28 15:19 UTC
 - Fenómeno El Niño: Continúa la situación meteorológica verde para Entre Ríos — https://concordia24.com.ar/fenomeno-el-nino-continua-la-situacion-meteorologica-verde-para-entre-rios/ _(bloqueado: contiene keyword 'niño')_
 - Persecución y disparos al borde de la tragedia: dos policías fueron desafectados tras herir a dos jóvenes — https://diarioelsol.com.ar/contenido/64448/persecucion-y-disparos-al-borde-de-la-tragedia-dos-policias-fueron-desafectados- _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2026-12-29 14:22 UTC
+- Fenómeno El Niño: Alerta amarilla para cinco departamentos de la provincia — https://concordia24.com.ar/fenomeno-el-nino-alerta-amarilla-para-cinco-departamentos-de-la-provincia/ _(bloqueado: contiene keyword 'niño')_
