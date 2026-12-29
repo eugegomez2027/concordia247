@@ -3461,3 +3461,8 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-29 14:22 UTC
 - Fenómeno El Niño: Alerta amarilla para cinco departamentos de la provincia — https://concordia24.com.ar/fenomeno-el-nino-alerta-amarilla-para-cinco-departamentos-de-la-provincia/ _(bloqueado: contiene keyword 'niño')_
+
+
+## Tanda 2026-12-29 22:58 UTC
+- Robó una moto y fue detenido en su huida. — https://diarioelsol.com.ar/contenido/64483/robo-una-moto-y-fue-detenido-en-su-huida _(bloqueado: contiene keyword 'detenido')_
+- Vecinos lincharon a un hombre tras intentar tocar a niñas: terminó hospitalizado — https://diarioelsol.com.ar/contenido/64481/vecinos-lincharon-a-un-hombre-tras-intentar-tocar-a-ninas-termino-hospitalizado _(bloqueado: contiene keyword 'niña')_
