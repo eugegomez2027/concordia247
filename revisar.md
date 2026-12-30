@@ -3470,3 +3470,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-30 04:33 UTC
 - Ruta 14: una camioneta volcó y dejó tres heridos, entre ellos un niño — https://diarioelsol.com.ar/contenido/64485/ruta-14-una-camioneta-volco-y-dejo-tres-heridos-entre-ellos-un-nino _(bloqueado: contiene keyword 'niño')_
+
+
+## Tanda 2026-12-30 13:30 UTC
+- El Fenómeno El Niño golpeó con fuerza a Concordia: más de 130 milímetros de lluvia, barrios anegados y cortes de energía — https://concordia24.com.ar/el-fenomeno-el-nino-golpeo-con-fuerza-a-concordia-mas-de-130-milimetros-de-lluvia-barrios-anegados-y-cortes-de-energia/ _(bloqueado: contiene keyword 'niño')_
