@@ -3466,3 +3466,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 ## Tanda 2026-12-29 22:58 UTC
 - Robó una moto y fue detenido en su huida. — https://diarioelsol.com.ar/contenido/64483/robo-una-moto-y-fue-detenido-en-su-huida _(bloqueado: contiene keyword 'detenido')_
 - Vecinos lincharon a un hombre tras intentar tocar a niñas: terminó hospitalizado — https://diarioelsol.com.ar/contenido/64481/vecinos-lincharon-a-un-hombre-tras-intentar-tocar-a-ninas-termino-hospitalizado _(bloqueado: contiene keyword 'niña')_
+
+
+## Tanda 2026-12-30 04:33 UTC
+- Ruta 14: una camioneta volcó y dejó tres heridos, entre ellos un niño — https://diarioelsol.com.ar/contenido/64485/ruta-14-una-camioneta-volco-y-dejo-tres-heridos-entre-ellos-un-nino _(bloqueado: contiene keyword 'niño')_
