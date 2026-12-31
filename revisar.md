@@ -3484,3 +3484,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 - Fenómeno El Niño: Toda la provincia se encuentra en una situación verde — https://concordia24.com.ar/fenomeno-el-nino-toda-la-provincia-se-encuentra-en-una-situacion-verde/ _(bloqueado: contiene keyword 'niño')_
 - La oposición exige al Gobierno reconocer el triunfo de Lula y citar a ministros por la fuga de Flavio Bolsonaro — https://diarioelsol.com.ar/contenido/64500/la-oposicion-exige-al-gobierno-reconocer-el-triunfo-de-lula-y-citar-a-ministros- _(bloqueado: contiene keyword 'presunto')_
 - Con Néstor Pavón en la sala, comenzó un nuevo juicio por su rol en el femicidio de Micaela García — https://diarioelsol.com.ar/contenido/64503/con-nestor-pavon-en-la-sala-comenzo-un-nuevo-juicio-por-su-rol-en-el-femicidio-d _(bloqueado: contiene keyword 'crimen')_
+
+
+## Tanda 2026-12-31 23:01 UTC
+- Un hombre de 74 años fue arrastrado por la corriente del Arroyo Yeruá y la Policía lo rescató — https://concordia24.com.ar/un-hombre-de-74-anos-fue-arrastrado-por-la-corriente-del-arroyo-yerua-y-la-policia-lo-rescato/ _(bloqueado: contiene keyword 'policía')_
