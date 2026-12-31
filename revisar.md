@@ -3478,3 +3478,9 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-31 04:40 UTC
 - El sueldo cada vez dura menos y el impacto es más fuerte en los ingresos más bajos — https://diarioelsol.com.ar/contenido/64499/el-sueldo-cada-vez-dura-menos-y-el-impacto-es-mas-fuerte-en-los-ingresos-mas-baj _(bloqueado: contiene keyword 'menor')_
+
+
+## Tanda 2026-12-31 13:45 UTC
+- Fenómeno El Niño: Toda la provincia se encuentra en una situación verde — https://concordia24.com.ar/fenomeno-el-nino-toda-la-provincia-se-encuentra-en-una-situacion-verde/ _(bloqueado: contiene keyword 'niño')_
+- La oposición exige al Gobierno reconocer el triunfo de Lula y citar a ministros por la fuga de Flavio Bolsonaro — https://diarioelsol.com.ar/contenido/64500/la-oposicion-exige-al-gobierno-reconocer-el-triunfo-de-lula-y-citar-a-ministros- _(bloqueado: contiene keyword 'presunto')_
+- Con Néstor Pavón en la sala, comenzó un nuevo juicio por su rol en el femicidio de Micaela García — https://diarioelsol.com.ar/contenido/64503/con-nestor-pavon-en-la-sala-comenzo-un-nuevo-juicio-por-su-rol-en-el-femicidio-d _(bloqueado: contiene keyword 'crimen')_
