@@ -3492,3 +3492,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2027-01-01 04:56 UTC
 - Falleció la mujer que fue atropellada en la Avda San Lorenzo y Nogoyá. — https://diarioelsol.com.ar/contenido/64508/fallecio-la-mujer-que-fue-atropellada-en-la-avda-san-lorenzo-y-nogoya _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2027-01-01 23:06 UTC
+- Sospechosa y violenta agresión al femicida de Micaela García en prisión — https://diarioelsol.com.ar/contenido/64527/sospechosa-y-violenta-agresion-al-femicida-de-micaela-garcia-en-prision _(bloqueado: contiene keyword 'homicidio')_
