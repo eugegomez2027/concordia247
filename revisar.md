@@ -3488,3 +3488,7 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2026-12-31 23:01 UTC
 - Un hombre de 74 años fue arrastrado por la corriente del Arroyo Yeruá y la Policía lo rescató — https://concordia24.com.ar/un-hombre-de-74-anos-fue-arrastrado-por-la-corriente-del-arroyo-yerua-y-la-policia-lo-rescato/ _(bloqueado: contiene keyword 'policía')_
+
+
+## Tanda 2027-01-01 04:56 UTC
+- Falleció la mujer que fue atropellada en la Avda San Lorenzo y Nogoyá. — https://diarioelsol.com.ar/contenido/64508/fallecio-la-mujer-que-fue-atropellada-en-la-avda-san-lorenzo-y-nogoya _(bloqueado: contiene keyword 'policía')_
