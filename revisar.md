@@ -3496,3 +3496,10 @@ Items bloqueados por política (denuncias / menores / crimen / acusaciones) o ba
 
 ## Tanda 2027-01-01 23:06 UTC
 - Sospechosa y violenta agresión al femicida de Micaela García en prisión — https://diarioelsol.com.ar/contenido/64527/sospechosa-y-violenta-agresion-al-femicida-de-micaela-garcia-en-prision _(bloqueado: contiene keyword 'homicidio')_
+
+
+## Tanda 2027-01-02 04:28 UTC
+- Daniel Rossi repudió la imputación que le impuso la Justicia por presuntos delitos en la administración pública — https://diarioelsol.com.ar/contenido/64529/daniel-rossi-repudio-la-imputacion-que-le-impuso-la-justicia-por-presuntos-delit _(bloqueado: contiene keyword 'imputado')_
+- En Chajarí también se realizó una movilización por la docente asesinada en Corrientes — https://diarioelsol.com.ar/contenido/64531/en-chajari-tambien-se-realizo-una-movilizacion-por-la-docente-asesinada-en-corri _(bloqueado: contiene keyword 'asesin')_
+- En tres lugares distintos de la ciudad detienen a vendedores de drogas "al paso" — https://diarioelsol.com.ar/contenido/64537/en-tres-lugares-distintos-de-la-ciudad-detienen-a-vendedores-de-drogas-al-paso _(bloqueado: contiene keyword 'allanamiento')_
+- Allanaron una vivienda buscando elementos robados, encontraron drogas y la férrea oposición de tres jóvenes que terminaron detenidos. — https://diarioelsol.com.ar/contenido/64536/allanaron-una-vivienda-buscando-elementos-robados-encontraron-drogas-y-la-ferrea _(bloqueado: contiene keyword 'detenido')_
